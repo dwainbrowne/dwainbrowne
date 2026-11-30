@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title description">
-  <title id="title">2026 monthly gross source line additions for the SnapSuite mono-repo through Nov 23, 2026. The repository currently contains 3,495,199 non-blank source lines.</title>
+  <title id="title">2026 monthly gross source line additions for the SnapSuite mono-repo through Nov 30, 2026. The repository currently contains 3,572,270 non-blank source lines.</title>
   <desc id="description">A hand-drawn-style monthly bar chart. The current partial month is marked with an asterisk.</desc>
   <defs>
     <filter id="rough" x="-3%" y="-3%" width="106%" height="106%">
@@ -37,20 +37,14 @@
   </g>
   <g transform="translate(351 70)">
     <rect x="0" y="0" width="517" height="74" rx="9" fill="none" stroke="#ff6b73" stroke-width="2" filter="url(#rough)" />
-    <text x="18" y="31" class="kpi-value">3,495,199</text>
+    <text x="18" y="31" class="kpi-value">3,572,270</text>
     <text x="18" y="54" class="kpi-label">Current non-blank source lines · snapsuiteio/mono-repo</text>
   </g>
 
   <line x1="92" y1="432.0" x2="912" y2="432.0" class="grid" />
       <text x="76" y="437" class="tick" text-anchor="end">0</text>
-      <line x1="92" y1="382.4" x2="912" y2="382.4" class="grid" />
-      <text x="76" y="387.4" class="tick" text-anchor="end">200K</text>
-      <line x1="92" y1="332.8" x2="912" y2="332.8" class="grid" />
-      <text x="76" y="337.8" class="tick" text-anchor="end">400K</text>
-      <line x1="92" y1="283.2" x2="912" y2="283.2" class="grid" />
-      <text x="76" y="288.2" class="tick" text-anchor="end">600K</text>
-      <line x1="92" y1="233.6" x2="912" y2="233.6" class="grid" />
-      <text x="76" y="238.6" class="tick" text-anchor="end">800K</text>
+      <line x1="92" y1="308.0" x2="912" y2="308.0" class="grid" />
+      <text x="76" y="313" class="tick" text-anchor="end">500K</text>
       <line x1="92" y1="184.0" x2="912" y2="184.0" class="grid" />
       <text x="76" y="189" class="tick" text-anchor="end">1.0M</text>
   <line x1="92" y1="184" x2="92" y2="432" class="axis" filter="url(#rough)" />
@@ -85,13 +79,13 @@
       <rect x="717.3" y="353.3" width="47.8" height="78.7" rx="5" fill="url(#barFill)" filter="url(#rough)" />
       <text x="741.2" y="343.3" class="value" text-anchor="middle">317K</text>
       <text x="741.2" y="462" class="month" text-anchor="middle">Oct</text>
-      <rect x="785.6" y="239.3" width="47.8" height="192.7" rx="5" fill="url(#barFill)" filter="url(#rough)" />
-      <text x="809.5" y="229.3" class="value" text-anchor="middle">777K*</text>
+      <rect x="785.6" y="216.1" width="47.8" height="215.9" rx="5" fill="url(#barFill)" filter="url(#rough)" />
+      <text x="809.5" y="206.1" class="value" text-anchor="middle">870K</text>
       <text x="809.5" y="462" class="month" text-anchor="middle">Nov</text>
       <text x="877.8" y="462" class="month" text-anchor="middle">Dec</text>
 
   <text x="28" y="308" class="axis-label" text-anchor="middle" transform="rotate(-90 28 308)">Gross Lines Added</text>
   <text x="92" y="500" class="note">* Current month is partial · generated, dependency, build, coverage and minified files excluded</text>
-  <text x="912" y="500" class="updated" text-anchor="end">Updated Nov 23, 2026</text>
-  <text x="912" y="519" class="updated" text-anchor="end">c16cb914d</text>
+  <text x="912" y="500" class="updated" text-anchor="end">Updated Nov 30, 2026</text>
+  <text x="912" y="519" class="updated" text-anchor="end">1bbe0a6cc</text>
 </svg>
