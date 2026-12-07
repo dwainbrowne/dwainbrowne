@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title description">
-  <title id="title">2026 monthly gross source line additions for the SnapSuite mono-repo through Nov 30, 2026. The repository currently contains 3,572,270 non-blank source lines.</title>
+  <title id="title">2026 monthly gross source line additions for the SnapSuite mono-repo through Dec 7, 2026. The repository currently contains 3,625,112 non-blank source lines.</title>
   <desc id="description">A hand-drawn-style monthly bar chart. The current partial month is marked with an asterisk.</desc>
   <defs>
     <filter id="rough" x="-3%" y="-3%" width="106%" height="106%">
@@ -37,7 +37,7 @@
   </g>
   <g transform="translate(351 70)">
     <rect x="0" y="0" width="517" height="74" rx="9" fill="none" stroke="#ff6b73" stroke-width="2" filter="url(#rough)" />
-    <text x="18" y="31" class="kpi-value">3,572,270</text>
+    <text x="18" y="31" class="kpi-value">3,625,112</text>
     <text x="18" y="54" class="kpi-label">Current non-blank source lines · snapsuiteio/mono-repo</text>
   </g>
 
@@ -79,13 +79,15 @@
       <rect x="717.3" y="353.3" width="47.8" height="78.7" rx="5" fill="url(#barFill)" filter="url(#rough)" />
       <text x="741.2" y="343.3" class="value" text-anchor="middle">317K</text>
       <text x="741.2" y="462" class="month" text-anchor="middle">Oct</text>
-      <rect x="785.6" y="216.1" width="47.8" height="215.9" rx="5" fill="url(#barFill)" filter="url(#rough)" />
-      <text x="809.5" y="206.1" class="value" text-anchor="middle">870K</text>
+      <rect x="785.6" y="215.5" width="47.8" height="216.5" rx="5" fill="url(#barFill)" filter="url(#rough)" />
+      <text x="809.5" y="205.5" class="value" text-anchor="middle">873K</text>
       <text x="809.5" y="462" class="month" text-anchor="middle">Nov</text>
+      <rect x="853.9" y="415.7" width="47.8" height="16.3" rx="5" fill="url(#barFill)" filter="url(#rough)" />
+      <text x="877.8" y="405.7" class="value" text-anchor="middle">65.6K*</text>
       <text x="877.8" y="462" class="month" text-anchor="middle">Dec</text>
 
   <text x="28" y="308" class="axis-label" text-anchor="middle" transform="rotate(-90 28 308)">Gross Lines Added</text>
   <text x="92" y="500" class="note">* Current month is partial · generated, dependency, build, coverage and minified files excluded</text>
-  <text x="912" y="500" class="updated" text-anchor="end">Updated Nov 30, 2026</text>
-  <text x="912" y="519" class="updated" text-anchor="end">1bbe0a6cc</text>
+  <text x="912" y="500" class="updated" text-anchor="end">Updated Dec 7, 2026</text>
+  <text x="912" y="519" class="updated" text-anchor="end">84616a3ad</text>
 </svg>
