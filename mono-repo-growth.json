@@ -1,12 +1,12 @@
 {
   "repository": "snapsuiteio/mono-repo",
   "branch": "dev",
-  "commit": "8abac1369cb9ebed5149dcbce7ddc878ce7f1eb0",
+  "commit": "06688c4fd48ad56f40c27dc00d26101cee440d05",
   "year": 2026,
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-21",
   "managedRepositories": 100,
-  "currentSourceLines": 3699015,
-  "trackedSourceFiles": 21188,
+  "currentSourceLines": 3786540,
+  "trackedSourceFiles": 21797,
   "metric": {
     "monthly": "Gross added non-blank lines in non-merge commits, grouped by author date.",
     "current": "Non-blank lines in tracked source files at the measured commit.",
@@ -82,7 +82,7 @@
     {
       "month": "2026-12",
       "label": "Dec",
-      "additions": 156305,
+      "additions": 282608,
       "partial": true
     }
   ]
