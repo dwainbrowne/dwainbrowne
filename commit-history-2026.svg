@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title description">
-  <title id="title">2026 cumulative commit history for dwainbrowne. 15,197 authored commits through Dec 25, 2026.</title>
-  <desc id="description">A hand-drawn-style line chart with weekly points from January through Dec 25, 2026 and the remaining months visible through December.</desc>
+  <title id="title">2026 cumulative commit history for dwainbrowne. 15,197 authored commits through Dec 26, 2026.</title>
+  <desc id="description">A hand-drawn-style line chart with weekly points from January through Dec 26, 2026 and the remaining months visible through December.</desc>
   <defs>
     <filter id="rough" x="-3%" y="-3%" width="106%" height="106%">
       <feTurbulence type="fractalNoise" baseFrequency="0.018 0.13" numOctaves="1" seed="27" result="noise" />
@@ -80,8 +80,8 @@
         <line x1="835.3" y1="444" x2="835.3" y2="452" class="axis" />
         <text x="835.3" y="474" class="month" text-anchor="end">Dec</text>
 
-    <path d="M105.1,444.0 L111.7,444.0 L127.0,443.9 L142.3,443.0 L157.6,441.4 L172.9,438.5 L188.2,435.9 L203.5,434.1 L218.8,432.3 L234.1,430.0 L249.4,428.5 L264.7,427.9 L280.0,425.5 L295.3,423.4 L310.6,422.0 L325.9,420.0 L341.2,418.4 L356.5,416.1 L371.8,411.6 L387.1,407.3 L402.4,403.3 L417.7,402.6 L433.0,401.5 L448.3,398.9 L463.6,397.6 L479.0,396.5 L494.3,395.0 L509.6,390.4 L524.9,385.8 L540.2,380.6 L555.5,373.6 L570.8,367.8 L586.1,365.0 L601.4,363.8 L616.7,359.6 L632.0,353.5 L647.3,346.8 L662.6,336.8 L677.9,330.5 L693.2,323.7 L708.5,315.4 L723.8,309.2 L739.1,303.7 L754.4,286.7 L769.7,282.4 L785.0,262.7 L800.3,256.2 L815.6,240.7 L830.9,233.4 L846.2,224.6 L861.6,217.6 L876.9,208.9 L887.8,202.4 L887.8,444 L104,444 Z" fill="url(#lineGlow)" />
-    <path d="M105.1,444.0 L111.7,444.0 L127.0,443.9 L142.3,443.0 L157.6,441.4 L172.9,438.5 L188.2,435.9 L203.5,434.1 L218.8,432.3 L234.1,430.0 L249.4,428.5 L264.7,427.9 L280.0,425.5 L295.3,423.4 L310.6,422.0 L325.9,420.0 L341.2,418.4 L356.5,416.1 L371.8,411.6 L387.1,407.3 L402.4,403.3 L417.7,402.6 L433.0,401.5 L448.3,398.9 L463.6,397.6 L479.0,396.5 L494.3,395.0 L509.6,390.4 L524.9,385.8 L540.2,380.6 L555.5,373.6 L570.8,367.8 L586.1,365.0 L601.4,363.8 L616.7,359.6 L632.0,353.5 L647.3,346.8 L662.6,336.8 L677.9,330.5 L693.2,323.7 L708.5,315.4 L723.8,309.2 L739.1,303.7 L754.4,286.7 L769.7,282.4 L785.0,262.7 L800.3,256.2 L815.6,240.7 L830.9,233.4 L846.2,224.6 L861.6,217.6 L876.9,208.9 L887.8,202.4" fill="none" stroke="#ff6b73" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" filter="url(#rough)" />
+    <path d="M105.1,444.0 L111.7,444.0 L127.0,443.9 L142.3,443.0 L157.6,441.4 L172.9,438.5 L188.2,435.9 L203.5,434.1 L218.8,432.3 L234.1,430.0 L249.4,428.5 L264.7,427.9 L280.0,425.5 L295.3,423.4 L310.6,422.0 L325.9,420.0 L341.2,418.4 L356.5,416.1 L371.8,411.6 L387.1,407.3 L402.4,403.3 L417.7,402.6 L433.0,401.5 L448.3,398.9 L463.6,397.6 L479.0,396.5 L494.3,395.0 L509.6,390.4 L524.9,385.8 L540.2,380.6 L555.5,373.6 L570.8,367.8 L586.1,365.0 L601.4,363.8 L616.7,359.6 L632.0,353.5 L647.3,346.8 L662.6,336.8 L677.9,330.5 L693.2,323.7 L708.5,315.4 L723.8,309.2 L739.1,303.7 L754.4,286.7 L769.7,282.4 L785.0,262.7 L800.3,256.2 L815.6,240.7 L830.9,233.4 L846.2,224.6 L861.6,217.6 L876.9,208.9 L890.0,202.4 L890.0,444 L104,444 Z" fill="url(#lineGlow)" />
+    <path d="M105.1,444.0 L111.7,444.0 L127.0,443.9 L142.3,443.0 L157.6,441.4 L172.9,438.5 L188.2,435.9 L203.5,434.1 L218.8,432.3 L234.1,430.0 L249.4,428.5 L264.7,427.9 L280.0,425.5 L295.3,423.4 L310.6,422.0 L325.9,420.0 L341.2,418.4 L356.5,416.1 L371.8,411.6 L387.1,407.3 L402.4,403.3 L417.7,402.6 L433.0,401.5 L448.3,398.9 L463.6,397.6 L479.0,396.5 L494.3,395.0 L509.6,390.4 L524.9,385.8 L540.2,380.6 L555.5,373.6 L570.8,367.8 L586.1,365.0 L601.4,363.8 L616.7,359.6 L632.0,353.5 L647.3,346.8 L662.6,336.8 L677.9,330.5 L693.2,323.7 L708.5,315.4 L723.8,309.2 L739.1,303.7 L754.4,286.7 L769.7,282.4 L785.0,262.7 L800.3,256.2 L815.6,240.7 L830.9,233.4 L846.2,224.6 L861.6,217.6 L876.9,208.9 L890.0,202.4" fill="none" stroke="#ff6b73" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" filter="url(#rough)" />
     <circle cx="111.7" cy="444.0" r="2.1" fill="#ff8a91" opacity="0.9" />
     <circle cx="127.0" cy="443.9" r="2.1" fill="#ff8a91" opacity="0.9" />
     <circle cx="142.3" cy="443.0" r="2.1" fill="#ff8a91" opacity="0.9" />
@@ -133,12 +133,12 @@
     <circle cx="846.2" cy="224.6" r="2.1" fill="#ff8a91" opacity="0.9" />
     <circle cx="861.6" cy="217.6" r="2.1" fill="#ff8a91" opacity="0.9" />
     <circle cx="876.9" cy="208.9" r="2.1" fill="#ff8a91" opacity="0.9" />
-    <circle cx="887.8" cy="202.4" r="2.1" fill="#ff8a91" opacity="0.9" />
-    <circle cx="887.8" cy="202.4" r="5.5" fill="#ff8a91" filter="url(#softGlow)" />
+    <circle cx="890.0" cy="202.4" r="2.1" fill="#ff8a91" opacity="0.9" />
+    <circle cx="890.0" cy="202.4" r="5.5" fill="#ff8a91" filter="url(#softGlow)" />
     <text x="890.0" y="188.4" fill="#ff8a91" font-size="17" font-weight="700" text-anchor="end">15,197</text>
 
     <text x="503" y="508" class="axis-label" text-anchor="middle">2026</text>
     <text x="28" y="285" class="axis-label" text-anchor="middle" transform="rotate(-90 28 285)">Cumulative Commits</text>
-    <text x="902" y="508" class="updated" text-anchor="end">Updated Dec 25, 2026</text>
+    <text x="902" y="508" class="updated" text-anchor="end">Updated Dec 26, 2026</text>
   </g>
 </svg>
