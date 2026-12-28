@@ -1,11 +1,11 @@
 {
   "repository": "snapsuiteio/mono-repo",
   "year": 2026,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "totals": {
-    "mergedPullRequests": 839,
-    "closedIssues": 753,
-    "publishedReleases": 666
+    "mergedPullRequests": 852,
+    "closedIssues": 757,
+    "publishedReleases": 676
   },
   "metric": {
     "mergedPullRequests": "Pull requests whose GitHub merged timestamp falls in the month.",
@@ -104,9 +104,9 @@
     {
       "month": "2026-12",
       "label": "Dec",
-      "mergedPullRequests": 84,
-      "closedIssues": 75,
-      "publishedReleases": 47,
+      "mergedPullRequests": 97,
+      "closedIssues": 79,
+      "publishedReleases": 57,
       "partial": true
     }
   ]
